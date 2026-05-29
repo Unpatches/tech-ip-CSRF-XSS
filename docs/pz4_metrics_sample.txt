@@ -1,0 +1,10 @@
+http_in_flight_requests{service="tasks"} 1
+http_request_duration_seconds_count{method="GET",route="/metrics",service="tasks"} 2
+http_request_duration_seconds_count{method="GET",route="/v1/tasks",service="tasks"} 15
+http_request_duration_seconds_count{method="GET",route="/v1/tasks/:id",service="tasks"} 1
+http_request_duration_seconds_count{method="POST",route="/v1/tasks",service="tasks"} 1
+http_requests_total{method="GET",route="/metrics",service="tasks",status="200"} 2
+http_requests_total{method="GET",route="/v1/tasks",service="tasks",status="200"} 10
+http_requests_total{method="GET",route="/v1/tasks",service="tasks",status="401"} 5
+http_requests_total{method="GET",route="/v1/tasks/:id",service="tasks",status="200"} 1
+http_requests_total{method="POST",route="/v1/tasks",service="tasks",status="201"} 1
